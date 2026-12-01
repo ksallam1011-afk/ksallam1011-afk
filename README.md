@@ -43,5 +43,4 @@ A frontend role where I own real client sites end to end — build, CMS setup, d
 
 - ✉️ **ksallam1011@gmail.com**
 - 🌐 **Portfolio:** [ksallam-portfolio.pages.dev](https://ksallam-portfolio.pages.dev)
-- 💼 **LinkedIn:** [in/your-handle](https://www.linkedin.com/in/your-handle) <!-- TODO: replace -->
 - 📍 Egypt — open to remote
