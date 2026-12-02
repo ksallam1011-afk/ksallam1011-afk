@@ -14,6 +14,7 @@ I build static sites with **Astro + Tailwind + Decap CMS**: hand it to a busines
 
 | Project | What it does | Stack | Live |
 |---|---|---|---|
+| **Masafa** | Arabic-first daily habit tracker — 12-week heatmap with streak-based shading, current & longest streaks, 30-day adherence, safe `localStorage` with in-session fallback, light/dark and reduced-motion support | Astro 7 · TypeScript · Vanilla CSS · Cloudflare | [masafa.pages.dev](https://masafa.pages.dev) |
 | **Al-Iman Travels** | Arabic travel-booking landing page with a full CMS — trips, prices, testimonials and WhatsApp screenshots edited by the owner; lazy YouTube facades, `wa.me` booking links | Astro 7 · Decap CMS · Cloudflare | [al-iman-travels.pages.dev](https://al-iman-travels.pages.dev) |
 | **Luahah** | Marketplace where visitors list art panels, with a private admin dashboard for approvals and owner verification | Astro SSR · Cloudflare Workers · D1 · Tailwind | [luahah.pages.dev](https://luahah.pages.dev) |
 | **Dar Al Ward** | Flower shop with a cart that turns into a structured WhatsApp order, content managed from a CMS | Astro 7 · Tailwind 4 · Decap CMS · Cloudflare | [dar-alward.ksallam1011.workers.dev](https://dar-alward.ksallam1011.workers.dev) |
